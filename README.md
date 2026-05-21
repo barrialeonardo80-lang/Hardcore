@@ -1,0 +1,2 @@
+# Hardcore
+Fixed to mode
